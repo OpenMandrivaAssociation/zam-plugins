@@ -6,7 +6,7 @@ Version:	4.5
 Release:	1
 License:	GPLv2+ and ISC
 Group:	Sound
-Url:		https://www.zamaudio.com/
+Url:		https://github.com/zamaudio/zam-plugins
 # Submodules are a pain
 #Source0:	https://github.com/zamaudio/zam-plugins/archive/%%{name}-%%{version}.tar.gz
 Source0:	%{name}-%{version}.tar.xz
